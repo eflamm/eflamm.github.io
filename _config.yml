@@ -21,6 +21,7 @@ author: Eric Flamm
 
 navbar-links:
   About Me: "aboutme"
+  The Blog: "blog"
   Resources:
     - Beautiful Jekyll: "https://beautifuljekyll.com"
 
@@ -244,7 +245,7 @@ kramdown:
 defaults:
   -
     scope:
-      path: ""
+      path: "blog"
       type: "posts"
     values:
       layout: "post"
